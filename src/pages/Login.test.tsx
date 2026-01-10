@@ -7,4 +7,9 @@ describe('Login', () => {
     const html = renderToString(<Login />)
     expect(html).toContain('Iniciar sesión')
   })
+
+  it('muestra el botón para alternar la contraseña', () => {
+    const html = renderToString(<Login />)
+    expect(html).toContain('Mostrar')
+  })
 })
