@@ -1,3 +1,170 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f4f5f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
+}
+
+.layout-body {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: calc(100vh - 56px);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 24px;
+  background: #1b2a41;
+  color: #fff;
+}
+
+.navbar .brand {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+.sidebar {
+  padding: 24px 0;
+  background: #fff;
+  border-right: 1px solid #e2e8f0;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 24px;
+  color: #334155;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #f1f5f9;
+}
+
+.content {
+  padding: 32px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+.card p {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #f8fafc;
+  color: #64748b;
+}
+
+.login {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.login-card {
+  display: grid;
+  gap: 16px;
+  width: 320px;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.login-card label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.login-card input {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.login-card button {
+  padding: 10px 0;
+  color: #fff;
+  background: #1b2a41;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0 0 8px;
 }
