@@ -1,3 +1,5 @@
+import { useState } from 'react'
+
 const reservas = [
   { id: 1024, pelicula: 'Dune: Parte Tres', sala: 5, funciones: '20:30' },
   { id: 1025, pelicula: 'Oppenheimer 4K', sala: 2, funciones: '22:00' },
@@ -5,9 +7,14 @@ const reservas = [
 ]
 
 export default function Reservas() {
+  const [query, setQuery] = useState('')
+  const filtradas = reservas.filter((r) =>
+    r.pelicula.toLowerCase().includes(query.toLowerCase()),
+  )
+
   return (
     <section>
-      <h1>Reservas</h1>
+      <h1>Reservas <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar película…" /></h1>
       <table>
         <thead>
           <tr>
@@ -18,7 +25,7 @@ export default function Reservas() {
           </tr>
         </thead>
         <tbody>
-          {reservas.map(({ id, pelicula, sala, funciones }) => (
+          {filtradas.map(({ id, pelicula, sala, funciones }) => (
             <tr key={id}>
               <td>{id}</td>
               <td>{pelicula}</td>
