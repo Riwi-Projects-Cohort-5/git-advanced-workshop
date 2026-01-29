@@ -168,3 +168,14 @@ dt {
 dd {
   margin: 0 0 8px;
 }
+
+@media (max-width: 720px) {
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  th,
+  td {
+    white-space: nowrap;
+  }
+}
