@@ -168,3 +168,8 @@ dt {
 dd {
   margin: 0 0 8px;
 }
+
+.navbar a.active {
+  color: #fff;
+  font-weight: 600;
+}

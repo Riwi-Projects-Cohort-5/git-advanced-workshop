@@ -1,21 +1,28 @@
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
+
+const links = [
+  { to: '/dashboard', label: 'Dashboard' },
+  { to: '/reservas', label: 'Reservas' },
+  { to: '/perfil', label: 'Perfil' },
+]
 
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <Link className="brand" to="/dashboard">
+      <NavLink className="brand" to="/dashboard">
         CineScope
-      </Link>
+      </NavLink>
       <ul>
-        <li>
-          <Link to="/dashboard">Dashboard</Link>
-        </li>
-        <li>
-          <Link to="/reservas">Reservas</Link>
-        </li>
-        <li>
-          <Link to="/perfil">Perfil</Link>
-        </li>
+        {links.map(({ to, label }) => (
+          <li key={to}>
+            <NavLink
+              to={to}
+              className={({ isActive }) => (isActive ? 'active' : undefined)}
+            >
+              {label}
+            </NavLink>
+          </li>
+        ))}
       </ul>
     </nav>
   )
