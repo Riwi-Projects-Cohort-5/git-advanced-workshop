@@ -11,7 +11,7 @@ export default function Login() {
           Contraseña
           <input type="password" placeholder="••••••••" />
         </label>
-        <button type="submit">Iniciar sesión</button>
+        <button type="submit">Entrar</button>
       </form>
     </div>
   )
